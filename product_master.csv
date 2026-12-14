@@ -1,0 +1,31 @@
+product_id,product,category,type
+P100,Paracetamol 650 mg tablet,Analgesic,Generic
+P101,Metformin 500 mg tablet,Antidiabetic,Generic
+P102,Amlodipine 5 mg tablet,Cardiac,Generic
+P103,Atorvastatin 10 mg tablet,Cardiac,Generic
+P104,Telmisartan 40 mg tablet,Cardiac,Generic
+P105,Pantoprazole 40 mg tablet,Gastro,Generic
+P106,Azithromycin 500 mg tablet,Antibiotic,Generic
+P107,Amoxicillin 500 mg capsule,Antibiotic,Generic
+P108,Cetirizine 10 mg tablet,Respiratory and allergy,Generic
+P109,Montelukast 10 mg tablet,Respiratory and allergy,Generic
+P110,Glimepiride 2 mg tablet,Antidiabetic,Generic
+P111,Levothyroxine 50 mcg tablet,Thyroid,Generic
+P112,Ibuprofen 400 mg tablet,Analgesic,Generic
+P113,Iron folic acid tablet,Vitamins and supplements,Generic
+P114,Vitamin D3 60000 IU capsule,Vitamins and supplements,Generic
+P115,ORS sachet,Gastro,Generic
+P116,Ondansetron 4 mg tablet,Gastro,Generic
+P117,Salbutamol inhaler,Respiratory and allergy,Generic
+P200,Velunex 5 mg tablet,Cardiac,Branded
+P201,Corathin 10 mg tablet,Cardiac,Branded
+P202,Dapralin 2 mg tablet,Antidiabetic,Branded
+P203,Kymzora 0.5 mg pen,Antidiabetic,Branded
+P204,Felbrona 500 mg tablet,Antibiotic,Branded
+P205,Lomarex 400 mg tablet,Analgesic,Branded
+P206,Ostiva 10 mg tablet,Mental health,Branded
+P207,Tesorin 10 mg tablet,Respiratory and allergy,Branded
+P208,Feverex 650 tablet,Analgesic,Branded
+P209,Glucovar 500 tablet,Antidiabetic,Branded
+P210,Gastrolin 40 tablet,Gastro,Branded
+P211,Calcivita D3 tablet,Vitamins and supplements,Branded

@@ -1,0 +1,7 @@
+check,failing_rows,treatment
+Unit cost above selling price,9,Retained in margin calculation; positive costs are not automatically errors. Flag for pricing/procurement review; they generate negative unit margin.
+Negative units,6,Excluded from sales KPIs because the file has no return/adjustment flag; retained in raw file for audit.
+Blank category,12,Filled from product_master.csv by product_id.
+Revenue differs from units x price by more than 1 rupee,8,Recalculated all row revenue as units_sold × selling_price_inr; corrected values used in KPIs.
+Months outside Sep 2025 - Oct 2026,0,No out-of-range or unparseable months found.
+Duplicate month + branch + product,0,No duplicate keys found.
